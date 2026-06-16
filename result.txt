@@ -1,0 +1,7 @@
+# Port Scan Results for scanme.nmap.org
+
+[OPEN] Port 22 - ssh
+[OPEN] Port 80 - http
+
+Scan Complete!
+Time Taken: 1.53 seconds
