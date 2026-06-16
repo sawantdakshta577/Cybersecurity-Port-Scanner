@@ -65,5 +65,4 @@ Scan Complete!
 Time Taken: 1.53 seconds
 
 ## Author
-
-Your Name
+Dakshtanaya Sawant
